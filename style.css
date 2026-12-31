@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; font-size: 1.2rem; line-height: 1.8; margin: 0 auto; max-width: 40rem; padding: 1rem; color: #111; background: #fff; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+button { font: inherit; padding: .8rem 1.2rem; min-height: 48px; }
+h2 button { width: 100%; text-align: left; font-weight: bold; }
+p { margin: .6rem 0; }
+a { display: inline-block; padding: .6rem 0; color: #0645ad; }
+#reader { margin-top: 2.5rem; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #9cc3ff; } }
