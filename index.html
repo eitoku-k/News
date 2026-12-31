@@ -3,38 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ニュース読み上げテスト</title>
+<title>ニュース</title>
 <style>
   body { font-family: system-ui, sans-serif; font-size: 1.2rem; line-height: 1.8; margin: 0 auto; max-width: 40rem; padding: 1rem; color: #111; background: #fff; }
   h1 { font-size: 1.5rem; }
   h2 { font-size: 1.3rem; margin-top: 2.5rem; }
   button { font: inherit; padding: .8rem 1.2rem; min-height: 48px; }
   p { margin: .6rem 0; }
-  a { color: #0645ad; }
-  #reader { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } a { color: #9cc3ff; } }
+  h2 button { width: 100%; text-align: left; font-weight: bold; }
+  #reader { margin-top: 2.5rem; }
+  @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } }
 </style>
 </head>
 <body>
 <main>
-<h1>ニュース読み上げテスト</h1>
-<p>2026年12月31日作成。記事は3本です。</p>
+<h1>ニュース、12月31日、11時1分更新</h1>
+<p>記事は3本です。</p>
 
 <article>
-<h2>iPhone Duo、3か月待ちから翌日配送に。iPhone Mania、12月29日</h2>
-<button type="button">読み上げ、短い記事</button>
-<div class="body">
+<h2><button type="button" class="read">iPhone Duo、3か月待ちから翌日配送に。iPhone Mania、12月29日</button></h2>
+<button type="button" class="toggle" aria-expanded="false">本文</button>
+<div class="body" hidden>
 <p>折りたたみ式のiPhone Duoが、注文の翌日に届くようになってきました。</p>
 <p>発売直後は、3か月待ちと言われていました。</p>
 <p>台湾のメディア、デジタイムズによると、作り始めの時期にあった品質の問題が、おさまりつつあるそうです。</p>
 </div>
-<p><a href="https://iphone-mania.jp/iphone18-611147/">元の記事を開く、iPhone Mania</a></p>
 </article>
 
 <article>
-<h2>マイナポータルの電子申請に不正アクセス、約30万人分が漏えいか。ITmedia Mobile、12月25日</h2>
-<button type="button">読み上げ、中くらいの記事</button>
-<div class="body">
+<h2><button type="button" class="read">マイナポータルの電子申請に不正アクセス、約30万人分が漏えいか。ITmedia Mobile、12月25日</button></h2>
+<button type="button" class="toggle" aria-expanded="false">本文</button>
+<div class="body" hidden>
 <p>マイナポータルから使う電子申請の仕組みが、外部から不正アクセスを受けました。</p>
 <p>デジタル庁は、およそ30万人分の個人情報が漏れた疑いがあるとしています。</p>
 <p>ほとんどは、名前、性別、住所、生年月日とみられます。</p>
@@ -42,13 +41,12 @@
 <p>デジタル庁は一部のサービスを止めて、原因を調べています。</p>
 <p>人数や内容は、12月25日の時点のもので、今後変わるかもしれません。</p>
 </div>
-<p><a href="https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html">元の記事を開く、ITmedia Mobile</a></p>
 </article>
 
 <article>
-<h2>Googleにサイバー攻撃、AIのGemini 4のコードが流出。ITmedia NEWS、12月30日</h2>
-<button type="button">読み上げ、長い記事</button>
-<div class="body">
+<h2><button type="button" class="read">Googleにサイバー攻撃、AIのGemini 4のコードが流出。ITmedia NEWS、12月30日</button></h2>
+<button type="button" class="toggle" aria-expanded="false">本文</button>
+<div class="body" hidden>
 <p>GoogleのAI、Gemini 4のプログラムのコードが、サイバー攻撃で盗まれました。</p>
 <p>Googleがアメリカ時間の12月29日に明らかにしました。</p>
 <p>盗まれたのは、Gemini 4 HydrogenとGemini 4 Carbonという、2種類のAIのコードです。</p>
@@ -61,29 +59,29 @@
 <p>Googleは、これが含まれていたかを明らかにしていません。</p>
 <p>お客さんのデータや、ふだんのサービスへの影響はない、と説明しています。</p>
 <p>親会社のAlphabetは、重大な事件として、アメリカの証券取引委員会に届け出ました。</p>
-<p>これで、長い記事の読み上げは終わりです。</p>
 </div>
-<p><a href="https://www.itmedia.co.jp/news/article/2612/30/2000004477/">元の記事を開く、ITmedia NEWS</a></p>
 </article>
 </main>
 
 <div id="reader" aria-live="polite" aria-atomic="true"></div>
 
 <script>
-// ライブリージョンに本文を入れ、VoiceOver自身の声で読ませる。カーソルは動かさない。
+// 見出しを押すと、ライブリージョンに本文を入れてVoiceOver自身の声で読ませる。カーソルは動かさない。
+// 入れた本文はページの最後に普通の文として残し、一回のスワイプで全文を読めるようにする。
 const reader = document.getElementById('reader');
-let startTimer, clearTimer;
+let timer;
 document.querySelectorAll('article').forEach(article => {
-  article.querySelector('button').addEventListener('click', () => {
-    clearTimeout(startTimer);
-    clearTimeout(clearTimer);
+  const body = article.querySelector('.body');
+  const toggle = article.querySelector('.toggle');
+  article.querySelector('.read').addEventListener('click', () => {
+    clearTimeout(timer);
     reader.textContent = '';
-    const text = [...article.querySelectorAll('.body p')].map(p => p.textContent).join(' ');
-    startTimer = setTimeout(() => {
-      reader.textContent = text;
-      // 読み終わった頃に消し、ページの末尾に同じ文が残らないようにする
-      clearTimer = setTimeout(() => { reader.textContent = ''; }, 30000 + text.length * 400);
-    }, 700);
+    const text = [...body.querySelectorAll('p')].map(p => p.textContent).join(' ');
+    timer = setTimeout(() => { reader.textContent = text; }, 700);
+  });
+  toggle.addEventListener('click', () => {
+    body.hidden = !body.hidden;
+    toggle.setAttribute('aria-expanded', String(!body.hidden));
   });
 });
 </script>
