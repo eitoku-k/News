@@ -1,6 +1,126 @@
 {
- "updated": "12月31日、11時10分",
+ "updated": "12月31日、11時16分",
  "items": [
+  {
+   "cat": "it",
+   "source": "ITmedia Mobile",
+   "title": "今年のスマホ大賞はGalaxy Z Fold8、2年連続の1位",
+   "date": "12月31日",
+   "url": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
+   "body": [
+    "ITmedia Mobileが、スマホ・オブ・ザ・イヤー2026の配点と講評を公開しました。",
+    "Galaxy Z Fold8が、2連覇を果たしました。",
+    "値段を据え置いたarrows Alpha2も、快挙と評されています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "PC Watch",
+   "title": "iPhoneのAIはなぜ物足りないのか",
+   "date": "",
+   "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
+   "body": [
+    "iPhoneのAIが、いまひとつのままなのはなぜかを考える特集記事です。",
+    "AIのMuseの人気から見えてきた、スマホに標準で入っているAIの弱点を取り上げています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "ケータイ Watch",
+   "title": "ドコモ、コミックマーケット109で電波対策を強化",
+   "date": "",
+   "url": "https://k-tai.watch.impress.co.jp/docs/news/2168713.html",
+   "body": [
+    "ドコモが、コミックマーケット109に向けて電波の対策を強めました。",
+    "首都圏では初めてとなる最新の5G基地局や、常に設置しておくガラスアンテナを取り入れています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "INTERNET Watch",
+   "title": "昔からのネット接続会社、ベッコアメと3Webが終了へ",
+   "date": "",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2167995.html",
+   "body": [
+    "古くからあるインターネット接続サービスのベッコアメと3Webが、続けてサービスの終了を発表しました。",
+    "32年の歴史に幕を下ろすと伝えられています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "ギズモード・ジャパン",
+   "title": "AIのMuseに話した内容がインスタの広告に使われるか、設定の確認を",
+   "date": "",
+   "url": "https://www.gizmodo.jp/article/2612-meta-muse-interests-connector-settings/",
+   "body": [
+    "AIのMuseに話したことが、インスタグラムの広告に使われるのかを取り上げた記事です。",
+    "今のうちに確かめておきたい設定を紹介しています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "iPhone Mania",
+   "title": "Apple、画面の下に埋め込む新しいカメラを開発中か",
+   "date": "",
+   "url": "https://iphone-mania.jp/apple-611215/",
+   "body": [
+    "Appleが、画面の下に埋め込む新しい世代のカメラを開発しているかもしれない、という話題です。",
+    "まだ、うわさの段階の情報です。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "週刊アスキー",
+   "title": "iOS 26のセキュリティ更新が終了か、iOS 27への更新が必要に",
+   "date": "",
+   "url": "https://weekly.ascii.jp/elem/000/004/463/4463815/",
+   "body": [
+    "Appleが、iOS 26向けの安全のための更新を終えた可能性があると伝えられています。",
+    "安全に使い続けるには、iOS 27へ上げる必要がありそうな状況です。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "ゴリミー",
+   "title": "Macをスマートホームの親機にする無料ツールが登場",
+   "date": "",
+   "url": "https://gori.me/mac/mac-news/174384",
+   "body": [
+    "Macを、Zigbeeという方式のスマートホーム機器の親機にできる無料のツールが登場しました。",
+    "家に置くハブという中継用の機器を、1台減らせるかもしれないとのことです。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "Publickey",
+   "title": "JavaScriptの調査、State of JavaScript 2026が発表",
+   "date": "",
+   "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+   "body": [
+    "プログラミング言語JavaScriptについての調査、State of JavaScript 2026が発表されました。",
+    "記事は、AIがプログラムを書く時代に、開発の土台となるフレームワークを選ぶ意味が薄れてきたのか、と問いかけています。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "it",
+   "source": "Security NEXT",
+   "title": "学研グループ共通のIDサービスに不正アクセス",
+   "date": "",
+   "url": "https://www.security-next.com/194699",
+   "body": [
+    "学研ホールディングスの、グループ共通のIDサービスが不正アクセスを受けました。"
+   ],
+   "isNew": true
+  },
   {
    "cat": "it",
    "source": "ITmedia NEWS",
@@ -13,60 +133,6 @@
     "犯人は社員のログイン情報にからむ弱点を突き、クリスマスの時期にテスト用のクラウドへ入り込みました。",
     "AIの中身にあたる重みというデータまで盗まれたかどうかは、明らかにされていません。",
     "Googleは、お客さんのデータへの影響はないと説明しています。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "ITmedia AIプラス",
-   "title": "今年よく読まれたAIの記事、1位はセブンイレブンのAIポップ",
-   "date": "12月29日",
-   "url": "https://news.yahoo.co.jp/articles/5d3b3488a0ca39dd308dd7b9d8cd5ec5f1bab658",
-   "body": [
-    "ITmedia AIプラスが、今年よく読まれた独自記事の順位を発表しました。",
-    "1位は、セブンイレブンの店先に貼られた、AIで作ったポップの話題です。",
-    "絵が不自然だとXで指摘が相次ぎ、会社は一部の店がAIを使っていると認めました。",
-    "2位は、ChatGPTの有料プランを契約し直すと、ドル払いから円払いに変わるという記事でした。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "ITmedia Mobile",
-   "title": "10月の人気記事、Appleのスマートディスプレイは日本で未発売",
-   "date": "12月30日",
-   "url": "https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
-   "body": [
-    "ITmedia Mobileが、10月によく読まれた記事を振り返りました。",
-    "1位は、Apple初のスマートディスプレイ、HomeViewを紹介した記事です。",
-    "ただし、日本ではまだ売られていません。",
-    "また10月20日からは、Androidのスマホでも、顔写真や住所の証明を含め、iPhoneと同じようにマイナンバーカードの機能が使えるようになりました。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "PC Watch",
-   "title": "デルの宮崎サポート拠点、AIの本格導入に慎重",
-   "date": "12月31日",
-   "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
-   "body": [
-    "デルの宮崎カスタマーセンターが、AIの本格的な導入に慎重な姿勢を見せています。",
-    "本格的に入れると、お客さんの満足度が6割台まで下がるおそれもあると見ているためです。",
-    "AIでサポートの質や効率が上がると期待される一方、働く技術者にはこれまで以上の腕が求められるとしています。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "ケータイ Watch",
-   "title": "ライターが今年役に立ったと振り返る健康グッズ",
-   "date": "12月31日",
-   "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165455.html",
-   "body": [
-    "ケータイ Watchのライターが、今年紹介した品物の中で、健康に関するものが地味に役立ったと振り返っています。",
-    "その一つが、スマホとつながるオムロンの血圧計です。",
-    "毎日同じころに測って記録を続けると、自分では気づきにくい血圧の変化がわかるそうです。"
    ],
    "isNew": false
   },
@@ -86,49 +152,6 @@
   },
   {
    "cat": "it",
-   "source": "ギズモード・ジャパン",
-   "title": "iPhoneは早めの更新を、iOS 27.3.1で弱点を修正",
-   "date": "12月22日",
-   "url": "https://www.gizmodo.jp/article/2612-ios-27-3-1-security-update/",
-   "body": [
-    "AppleがiOS 27.3.1を出し、安全に関わる弱点を3件直しました。",
-    "そのうちの1件は、特定の人を狙った攻撃に、すでに使われた可能性があります。",
-    "バックアップに関わる部分の弱点で、悪用されると、勝手にプログラムを動かされるおそれがありました。",
-    "iPadやMacも対象なので、早めの更新がすすめられています。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "iPhone Mania",
-   "title": "一部のAirPods Pro 3で、iPhoneの空き容量が減り続ける不具合",
-   "date": "12月31日",
-   "url": "https://iphone-mania.jp/airpods-611212/",
-   "body": [
-    "AirPods Pro 3をつないだiPhoneで、空き容量がどんどん減る不具合が報告されています。",
-    "イヤホン用の更新ファイルが、何度もiPhoneに保存されてしまうためです。",
-    "更新の番号に間違いがあり、iPhoneが新しい更新があると勘違いしているようです。",
-    "12月31日の午前の時点で、Appleの公式な説明は見つかっていません。",
-    "容量が急に減るときは、AirPodsの登録を解除すると止まりますが、また起きることもあるそうです。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
-   "source": "ゴリミー",
-   "title": "Apple製品は、初売りと整備済みと学割のどれが安いか",
-   "date": "12月31日",
-   "url": "https://gori.me/apple/apple-news/174386",
-   "body": [
-    "Appleの初売り、整備済み製品、学割のどれが安いかを、11の製品で比べた記事です。",
-    "MacBook Proは整備済み製品が2万6000円から3万円ほど安くなりました。",
-    "iPadとApple Watchは、初売りがお得です。",
-    "学割がいちばん安かったのは、Mac miniだけでした。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "it",
    "source": "GIGAZINE",
    "title": "AIに先を越された研究者が、数学者に助言",
    "date": "12月31日",
@@ -142,30 +165,28 @@
    "isNew": false
   },
   {
-   "cat": "it",
-   "source": "Publickey",
-   "title": "生成AIを会社全体で使う国内企業は30パーセント",
-   "date": "12月24日",
-   "url": "https://www.publickey1.jp/#20261224",
+   "cat": "general",
+   "source": "時事ドットコム",
+   "title": "空き家を狙った窃盗、6年で4倍を超える",
+   "date": "12月30日",
+   "url": "https://www.jiji.com/jc/article?k=2026123000567&g=soc&m=rss",
    "body": [
-    "矢野経済研究所の調べで、生成AIを会社全体で使っている国内企業は30パーセントでした。",
-    "一部の部署で使っている企業は40パーセントです。"
+    "空き家を狙った窃盗が全国で急に増え、6年で4倍を超えました。",
+    "防犯の対策が急がれています。",
+    "専門家は、できることから始めるよう話しています。"
    ],
-   "isNew": false
+   "isNew": true
   },
   {
    "cat": "general",
-   "source": "時事ドットコム",
-   "title": "北朝鮮、新たなミサイル配備の方針でアメリカをけん制",
-   "date": "12月31日",
-   "url": "https://www.jiji.com/jc/article?k=2026123000676&g=pol",
+   "source": "TBS NEWS DIG",
+   "title": "ロシアとウクライナ、年末年始の一時停戦の期間に入る",
+   "date": "",
+   "url": "https://news.yahoo.co.jp/articles/8136c97eaebe778e5063e402afb0bf493d1ef64c",
    "body": [
-    "北朝鮮のキム・ジョンウン総書記が、アメリカに届く長距離ミサイルを新たに配備する考えを示しました。",
-    "移動できるものと、地下に置くものがあると強調しています。",
-    "トランプ大統領との関係は良いとしながらも、核を持つ国として認めることなどを、関係改善の条件にしています。",
-    "日本と韓国には、強い対決姿勢を見せました。"
+    "ロシアとウクライナの間で、年末年始の一時的な停戦の期間が始まりました。"
    ],
-   "isNew": false
+   "isNew": true
   },
   {
    "cat": "general",
@@ -177,19 +198,6 @@
     "東北地方は、元日から大荒れの天気になる見込みです。",
     "日本海側では、2日にかけて冬型の気圧配置が強まります。",
     "気象台は、暴風雪や高波に警戒するよう呼びかけています。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "general",
-   "source": "TBS NEWS DIG",
-   "title": "横須賀の子ども食堂が、24時間365日開くように",
-   "date": "",
-   "url": "https://news.yahoo.co.jp/articles/3f0b3b7b4cfed9a0d483665c55118b2a18ac2e90",
-   "body": [
-    "神奈川県横須賀市の子ども食堂、よこすかなかながやが、今年4月から24時間365日開いています。",
-    "理事長は、誰もいなくなる時間を作りたくないと話しています。",
-    "これまでに深夜や早朝に訪れた人は、10人近くいるそうです。"
    ],
    "isNew": false
   },
@@ -207,6 +215,19 @@
   },
   {
    "cat": "sns",
+   "source": "Togetter",
+   "title": "年末年始の義実家、分家は来ないでと怒られて行かなくなった話",
+   "date": "",
+   "url": "https://togetter.com/li/2792381",
+   "body": [
+    "結婚前から、年末年始は義理の実家で過ごすのが恒例だった、という人の投稿が話題です。",
+    "ところが、義理の兄が結婚した相手から、分家は大みそかと元日に実家へ入ってはいけないと、ひどく怒られました。",
+    "それ以来、行っていないそうです。"
+   ],
+   "isNew": true
+  },
+  {
+   "cat": "sns",
    "source": "ねとらぼ",
    "title": "洗ったぬいぐるみを乾燥機にかけたら、1匹だけ特等席に",
    "date": "12月31日",
@@ -215,18 +236,6 @@
     "ぬいぐるみをまとめて洗って乾燥機にかけたところ、1匹だけがくつろぐような場所におさまっていた、という投稿がXで話題です。",
     "ただものではない、意思を持っている、といった声が集まりました。",
     "投稿は2090万回以上見られ、いいねは70万件を超えています。"
-   ],
-   "isNew": false
-  },
-  {
-   "cat": "sns",
-   "source": "Togetter",
-   "title": "親せきの集まりでSwitch 2のマリオカートが大人気",
-   "date": "12月30日",
-   "url": "https://togetter.com/li/2792232",
-   "body": [
-    "親せきの集まりにSwitch 2を持っていったら、いとこたちがマリオカートに夢中になった、という投稿が話題です。",
-    "それを親たちが見守る様子に、年末らしい、任天堂が望んだ世界だ、といった声が寄せられました。"
    ],
    "isNew": false
   },
@@ -243,6 +252,18 @@
     "本番では、特別企画でDJ役を務めます。"
    ],
    "isNew": false
+  },
+  {
+   "cat": "a11y",
+   "source": "ITmedia PC USER",
+   "title": "Apple、国際障害者デーに新しい動画を公開",
+   "date": "12月2日",
+   "url": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news086.html",
+   "body": [
+    "Appleが、国際障害者デーに合わせて、All Day Longという新しい動画を公開しました。",
+    "記事は、iPhoneが目や耳の代わりになることを、3つの進化とプライバシーの大切さという点から伝えています。"
+   ],
+   "isNew": true
   },
   {
    "cat": "a11y",
